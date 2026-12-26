@@ -1,0 +1,11 @@
+RecipeGenie recommendation relevance tests
+
+paneer tomato onion -> ['Paneer Bhurji', 'Paneer Tikka', 'Paneer Butter Masala']
+potato onion tomato -> ['Aloo Masala', 'Aloo Gobi', 'Potato Sandwich']
+egg rice onion garlic -> ['Egg Fried Rice', 'Chicken Fried Rice', 'Fried Rice with Vegetables']
+chicken tomato onion garlic -> ['Chicken Masala', 'Chicken Curry', 'Chicken Fried Rice']
+pasta tomato garlic -> ['Pesto Pasta', 'Tomato Basil Pasta', 'Mushroom Pasta']
+noodles garlic butter -> ['Garlic Butter Noodles', 'Vegetable Maggi', 'Veg Hakka Noodles']
+banana chocolate -> []
+
+All relevance checks passed: True

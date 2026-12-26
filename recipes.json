@@ -1,0 +1,1018 @@
+[
+  {
+    "name": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 35,
+    "difficulty": "Medium",
+    "spice": "Medium",
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "onion",
+      "butter",
+      "cream",
+      "garlic",
+      "ginger",
+      "garam masala"
+    ],
+    "steps": [
+      "Sauté onion, garlic and ginger in butter.",
+      "Add tomato and cook until soft, then blend.",
+      "Add garam masala and cream; simmer.",
+      "Add paneer and cook for 5–7 minutes.",
+      "Serve with naan or rice."
+    ]
+  },
+  {
+    "name": "Paneer Tikka",
+    "cuisine": "Indian",
+    "category": "Starter",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "paneer",
+      "onion",
+      "tomato",
+      "yogurt",
+      "capsicum",
+      "chili",
+      "garam masala"
+    ],
+    "steps": [
+      "Mix yogurt, chili and garam masala.",
+      "Coat paneer and vegetables.",
+      "Rest for 15 minutes.",
+      "Grill or pan-cook until charred.",
+      "Serve with chutney."
+    ]
+  },
+  {
+    "name": "Aloo Masala",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "potato",
+      "onion",
+      "tomato",
+      "oil",
+      "turmeric",
+      "chili",
+      "cumin"
+    ],
+    "steps": [
+      "Par-cook potatoes.",
+      "Heat oil and crackle cumin.",
+      "Add onion, tomato and spices.",
+      "Add potato and toss.",
+      "Cook briefly and serve."
+    ]
+  },
+  {
+    "name": "Tomato Basil Pasta",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "onion",
+      "garlic",
+      "butter",
+      "basil",
+      "cheese"
+    ],
+    "steps": [
+      "Boil pasta.",
+      "Sauté onion and garlic in butter.",
+      "Add tomato and simmer.",
+      "Toss pasta through the sauce.",
+      "Finish with basil and cheese."
+    ]
+  },
+  {
+    "name": "Egg Fried Rice",
+    "cuisine": "Asian",
+    "category": "Main Course",
+    "diet": "Non-Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "rice",
+      "egg",
+      "onion",
+      "garlic",
+      "soy sauce",
+      "carrot",
+      "spring onion"
+    ],
+    "steps": [
+      "Scramble egg and set aside.",
+      "Sauté onion, garlic and carrot.",
+      "Add rice and soy sauce.",
+      "Return egg and toss.",
+      "Finish with spring onion."
+    ]
+  },
+  {
+    "name": "Chicken Masala",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Non-Vegetarian",
+    "time": 45,
+    "difficulty": "Medium",
+    "spice": "High",
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "onion",
+      "garlic",
+      "ginger",
+      "chili",
+      "garam masala"
+    ],
+    "steps": [
+      "Brown onion, garlic and ginger.",
+      "Add tomato and spices.",
+      "Add chicken and coat well.",
+      "Cook until tender.",
+      "Finish with garam masala."
+    ]
+  },
+  {
+    "name": "Vegetable Sandwich",
+    "cuisine": "International",
+    "category": "Snack",
+    "diet": "Vegetarian",
+    "time": 15,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "bread",
+      "tomato",
+      "onion",
+      "capsicum",
+      "cheese",
+      "butter"
+    ],
+    "steps": [
+      "Butter the bread.",
+      "Layer vegetables and cheese.",
+      "Season lightly.",
+      "Toast until crisp.",
+      "Slice and serve."
+    ]
+  },
+  {
+    "name": "Garlic Butter Noodles",
+    "cuisine": "Asian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "noodle",
+      "garlic",
+      "butter",
+      "soy sauce",
+      "spring onion",
+      "chili"
+    ],
+    "steps": [
+      "Boil noodles.",
+      "Sauté garlic in butter.",
+      "Add soy sauce and chili.",
+      "Toss in noodles.",
+      "Top with spring onion."
+    ]
+  },
+  {
+    "name": "Chole Masala",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 40,
+    "difficulty": "Medium",
+    "spice": "High",
+    "ingredients": [
+      "chickpea",
+      "onion",
+      "tomato",
+      "garlic",
+      "ginger",
+      "chili",
+      "cumin",
+      "garam masala"
+    ],
+    "steps": [
+      "Sauté cumin, onion, garlic and ginger.",
+      "Add tomato and spices.",
+      "Add cooked chickpeas.",
+      "Simmer until thick.",
+      "Finish with garam masala."
+    ]
+  },
+  {
+    "name": "Rajma Masala",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 45,
+    "difficulty": "Medium",
+    "spice": "Medium",
+    "ingredients": [
+      "kidney bean",
+      "onion",
+      "tomato",
+      "garlic",
+      "ginger",
+      "cumin",
+      "garam masala"
+    ],
+    "steps": [
+      "Cook kidney beans.",
+      "Sauté cumin, onion, garlic and ginger.",
+      "Add tomato and spices.",
+      "Add beans and simmer.",
+      "Serve with rice."
+    ]
+  },
+  {
+    "name": "Dal Tadka",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 30,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "lentil",
+      "onion",
+      "tomato",
+      "garlic",
+      "cumin",
+      "turmeric",
+      "chili"
+    ],
+    "steps": [
+      "Cook lentils with turmeric.",
+      "Temper cumin, garlic and onion.",
+      "Add tomato and chili.",
+      "Pour over dal.",
+      "Simmer and serve."
+    ]
+  },
+  {
+    "name": "Vegetable Pulao",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 30,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "rice",
+      "carrot",
+      "peas",
+      "onion",
+      "capsicum",
+      "cumin",
+      "ginger"
+    ],
+    "steps": [
+      "Sauté cumin, onion and ginger.",
+      "Add vegetables.",
+      "Add rice and water.",
+      "Cover and cook until fluffy.",
+      "Rest before serving."
+    ]
+  },
+  {
+    "name": "Jeera Rice",
+    "cuisine": "Indian",
+    "category": "Side Dish",
+    "diet": "Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "rice",
+      "cumin",
+      "butter",
+      "onion"
+    ],
+    "steps": [
+      "Crackle cumin in butter.",
+      "Add onion.",
+      "Add cooked rice and toss.",
+      "Season.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Masala Omelette",
+    "cuisine": "Indian",
+    "category": "Breakfast",
+    "diet": "Non-Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "egg",
+      "onion",
+      "tomato",
+      "chili",
+      "capsicum",
+      "coriander"
+    ],
+    "steps": [
+      "Beat eggs with vegetables.",
+      "Season.",
+      "Cook in a hot pan.",
+      "Cook both sides.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Egg Bhurji",
+    "cuisine": "Indian",
+    "category": "Breakfast",
+    "diet": "Non-Vegetarian",
+    "time": 15,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "egg",
+      "onion",
+      "tomato",
+      "chili",
+      "capsicum",
+      "butter"
+    ],
+    "steps": [
+      "Sauté onion, tomato and chili.",
+      "Add capsicum.",
+      "Add beaten eggs.",
+      "Scramble until cooked.",
+      "Serve with toast."
+    ]
+  },
+  {
+    "name": "Chicken Fried Rice",
+    "cuisine": "Asian",
+    "category": "Main Course",
+    "diet": "Non-Vegetarian",
+    "time": 30,
+    "difficulty": "Medium",
+    "spice": "Medium",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "garlic",
+      "soy sauce",
+      "carrot",
+      "spring onion"
+    ],
+    "steps": [
+      "Cook chicken.",
+      "Stir-fry vegetables.",
+      "Add rice and soy sauce.",
+      "Add chicken and toss.",
+      "Finish with spring onion."
+    ]
+  },
+  {
+    "name": "Chicken Tikka",
+    "cuisine": "Indian",
+    "category": "Starter",
+    "diet": "Non-Vegetarian",
+    "time": 35,
+    "difficulty": "Medium",
+    "spice": "Medium",
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "onion",
+      "capsicum",
+      "chili",
+      "garam masala",
+      "ginger"
+    ],
+    "steps": [
+      "Marinate chicken in yogurt and spices.",
+      "Add onion and capsicum.",
+      "Rest for 20 minutes.",
+      "Grill until cooked and charred.",
+      "Serve hot."
+    ]
+  },
+  {
+    "name": "Chicken Curry",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Non-Vegetarian",
+    "time": 50,
+    "difficulty": "Medium",
+    "spice": "Medium",
+    "ingredients": [
+      "chicken",
+      "onion",
+      "tomato",
+      "garlic",
+      "ginger",
+      "turmeric",
+      "chili",
+      "cumin"
+    ],
+    "steps": [
+      "Brown onion with cumin.",
+      "Add garlic, ginger, tomato and spices.",
+      "Add chicken.",
+      "Add water and simmer.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Butter Chicken",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Non-Vegetarian",
+    "time": 50,
+    "difficulty": "Medium",
+    "spice": "Medium",
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "butter",
+      "cream",
+      "garlic",
+      "ginger",
+      "garam masala"
+    ],
+    "steps": [
+      "Cook chicken with ginger and garlic.",
+      "Make tomato-butter sauce.",
+      "Add cream and garam masala.",
+      "Add chicken and simmer.",
+      "Serve with naan or rice."
+    ]
+  },
+  {
+    "name": "Mushroom Masala",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 30,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "mushroom",
+      "onion",
+      "tomato",
+      "garlic",
+      "ginger",
+      "chili",
+      "garam masala"
+    ],
+    "steps": [
+      "Sauté mushrooms.",
+      "Cook onion, garlic and ginger.",
+      "Add tomato and spices.",
+      "Return mushrooms and simmer.",
+      "Finish with garam masala."
+    ]
+  },
+  {
+    "name": "Mushroom Pasta",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "pasta",
+      "mushroom",
+      "garlic",
+      "butter",
+      "cream",
+      "cheese"
+    ],
+    "steps": [
+      "Boil pasta.",
+      "Sauté mushroom and garlic in butter.",
+      "Add cream.",
+      "Toss in pasta.",
+      "Finish with cheese."
+    ]
+  },
+  {
+    "name": "White Sauce Pasta",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 30,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "pasta",
+      "butter",
+      "cream",
+      "milk",
+      "cheese",
+      "garlic"
+    ],
+    "steps": [
+      "Boil pasta.",
+      "Make butter, garlic and milk sauce.",
+      "Add cream and cheese.",
+      "Toss pasta through sauce.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Pesto Pasta",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "pasta",
+      "basil",
+      "garlic",
+      "cheese",
+      "olive oil",
+      "tomato"
+    ],
+    "steps": [
+      "Boil pasta.",
+      "Blend basil, garlic, cheese and olive oil.",
+      "Toss with pasta.",
+      "Add tomato if desired.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Garlic Bread",
+    "cuisine": "Italian",
+    "category": "Side Dish",
+    "diet": "Vegetarian",
+    "time": 15,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "bread",
+      "garlic",
+      "butter",
+      "cheese",
+      "basil"
+    ],
+    "steps": [
+      "Mix butter, garlic and basil.",
+      "Spread on bread.",
+      "Top with cheese.",
+      "Bake until crisp.",
+      "Serve warm."
+    ]
+  },
+  {
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 35,
+    "difficulty": "Medium",
+    "spice": "Low",
+    "ingredients": [
+      "pizza base",
+      "tomato",
+      "cheese",
+      "basil",
+      "olive oil",
+      "garlic"
+    ],
+    "steps": [
+      "Spread tomato sauce on base.",
+      "Add cheese and basil.",
+      "Drizzle olive oil.",
+      "Bake until crisp.",
+      "Slice and serve."
+    ]
+  },
+  {
+    "name": "Vegetable Maggi",
+    "cuisine": "Indian",
+    "category": "Snack",
+    "diet": "Vegetarian",
+    "time": 15,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "noodle",
+      "onion",
+      "tomato",
+      "carrot",
+      "capsicum",
+      "chili",
+      "butter"
+    ],
+    "steps": [
+      "Sauté vegetables in butter.",
+      "Add chili and tomato.",
+      "Add water and noodles.",
+      "Cook until tender.",
+      "Serve hot."
+    ]
+  },
+  {
+    "name": "Veg Hakka Noodles",
+    "cuisine": "Asian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "noodle",
+      "onion",
+      "carrot",
+      "capsicum",
+      "garlic",
+      "soy sauce",
+      "spring onion"
+    ],
+    "steps": [
+      "Boil noodles.",
+      "Stir-fry garlic and vegetables.",
+      "Add noodles and soy sauce.",
+      "Toss quickly.",
+      "Finish with spring onion."
+    ]
+  },
+  {
+    "name": "Chilli Paneer",
+    "cuisine": "Asian",
+    "category": "Starter",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Medium",
+    "spice": "High",
+    "ingredients": [
+      "paneer",
+      "capsicum",
+      "onion",
+      "garlic",
+      "chili",
+      "soy sauce",
+      "spring onion"
+    ],
+    "steps": [
+      "Pan-sear paneer.",
+      "Stir-fry vegetables and chili.",
+      "Add soy sauce.",
+      "Toss paneer through sauce.",
+      "Top with spring onion."
+    ]
+  },
+  {
+    "name": "Paneer Bhurji",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "paneer",
+      "onion",
+      "tomato",
+      "capsicum",
+      "chili",
+      "butter"
+    ],
+    "steps": [
+      "Crumble paneer.",
+      "Sauté vegetables in butter.",
+      "Add paneer.",
+      "Cook briefly.",
+      "Serve with roti or bread."
+    ]
+  },
+  {
+    "name": "Aloo Gobi",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 30,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "potato",
+      "cauliflower",
+      "onion",
+      "tomato",
+      "turmeric",
+      "chili",
+      "cumin"
+    ],
+    "steps": [
+      "Heat oil and crackle cumin.",
+      "Add onion, tomato and spices.",
+      "Add potato and cauliflower.",
+      "Cover and cook.",
+      "Serve hot."
+    ]
+  },
+  {
+    "name": "Veggie Wrap",
+    "cuisine": "International",
+    "category": "Snack",
+    "diet": "Vegetarian",
+    "time": 15,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "tortilla",
+      "tomato",
+      "onion",
+      "capsicum",
+      "cheese",
+      "lettuce"
+    ],
+    "steps": [
+      "Warm tortilla.",
+      "Layer lettuce and vegetables.",
+      "Add cheese.",
+      "Roll tightly.",
+      "Toast lightly."
+    ]
+  },
+  {
+    "name": "Cheese Omelette",
+    "cuisine": "International",
+    "category": "Breakfast",
+    "diet": "Non-Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "egg",
+      "cheese",
+      "butter",
+      "onion"
+    ],
+    "steps": [
+      "Beat eggs.",
+      "Sauté onion in butter.",
+      "Add eggs and cook.",
+      "Add cheese and fold.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Tomato Soup",
+    "cuisine": "International",
+    "category": "Soup",
+    "diet": "Vegetarian",
+    "time": 25,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "tomato",
+      "onion",
+      "garlic",
+      "butter",
+      "cream",
+      "basil"
+    ],
+    "steps": [
+      "Sauté onion and garlic.",
+      "Add tomatoes and water.",
+      "Simmer until soft.",
+      "Blend smooth.",
+      "Finish with cream and basil."
+    ]
+  },
+  {
+    "name": "Creamy Mushroom Soup",
+    "cuisine": "International",
+    "category": "Soup",
+    "diet": "Vegetarian",
+    "time": 30,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "mushroom",
+      "onion",
+      "garlic",
+      "butter",
+      "cream",
+      "milk"
+    ],
+    "steps": [
+      "Sauté mushroom, onion and garlic.",
+      "Add milk and simmer.",
+      "Blend part of the soup.",
+      "Add cream.",
+      "Serve warm."
+    ]
+  },
+  {
+    "name": "Caprese Salad",
+    "cuisine": "Italian",
+    "category": "Salad",
+    "diet": "Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "tomato",
+      "cheese",
+      "basil",
+      "olive oil"
+    ],
+    "steps": [
+      "Slice tomato and cheese.",
+      "Layer with basil.",
+      "Drizzle olive oil.",
+      "Season lightly.",
+      "Serve fresh."
+    ]
+  },
+  {
+    "name": "Avocado Toast",
+    "cuisine": "International",
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "bread",
+      "avocado",
+      "tomato",
+      "chili",
+      "lemon"
+    ],
+    "steps": [
+      "Toast bread.",
+      "Mash avocado with lemon and chili.",
+      "Spread on toast.",
+      "Top with tomato.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Chickpea Salad",
+    "cuisine": "International",
+    "category": "Salad",
+    "diet": "Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "chickpea",
+      "tomato",
+      "onion",
+      "cucumber",
+      "lemon",
+      "coriander"
+    ],
+    "steps": [
+      "Combine chickpeas and vegetables.",
+      "Add lemon.",
+      "Season and toss.",
+      "Rest five minutes.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Potato Sandwich",
+    "cuisine": "International",
+    "category": "Snack",
+    "diet": "Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "potato",
+      "bread",
+      "onion",
+      "butter",
+      "chili",
+      "cheese"
+    ],
+    "steps": [
+      "Mash cooked potato with onion and chili.",
+      "Butter bread.",
+      "Add filling and cheese.",
+      "Toast until crisp.",
+      "Serve."
+    ]
+  },
+  {
+    "name": "Fried Rice with Vegetables",
+    "cuisine": "Asian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 20,
+    "difficulty": "Easy",
+    "spice": "Medium",
+    "ingredients": [
+      "rice",
+      "carrot",
+      "onion",
+      "capsicum",
+      "garlic",
+      "soy sauce",
+      "spring onion"
+    ],
+    "steps": [
+      "Stir-fry garlic, onion and vegetables.",
+      "Add rice.",
+      "Season with soy sauce.",
+      "Toss over high heat.",
+      "Top with spring onion."
+    ]
+  },
+  {
+    "name": "Dal Khichdi",
+    "cuisine": "Indian",
+    "category": "Main Course",
+    "diet": "Vegetarian",
+    "time": 35,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "rice",
+      "lentil",
+      "turmeric",
+      "cumin",
+      "butter",
+      "onion"
+    ],
+    "steps": [
+      "Wash rice and lentils.",
+      "Cook with turmeric until soft.",
+      "Temper cumin and onion in butter.",
+      "Mix into khichdi.",
+      "Serve warm."
+    ]
+  },
+  {
+    "name": "Chocolate Toast",
+    "cuisine": "International",
+    "category": "Snack",
+    "diet": "Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "bread",
+      "chocolate",
+      "butter"
+    ],
+    "steps": [
+      "Butter the bread.",
+      "Add chocolate pieces or spread.",
+      "Toast until crisp and the chocolate melts.",
+      "Serve warm."
+    ]
+  },
+  {
+    "name": "Chocolate Banana Toast",
+    "cuisine": "International",
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 10,
+    "difficulty": "Easy",
+    "spice": "Low",
+    "ingredients": [
+      "bread",
+      "chocolate",
+      "banana",
+      "butter"
+    ],
+    "steps": [
+      "Butter the bread.",
+      "Add banana slices and chocolate.",
+      "Toast until golden and melted.",
+      "Serve warm."
+    ]
+  }
+]
